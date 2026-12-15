@@ -41,3 +41,15 @@ Department of Electronics and Communication Engineering
 National Institute of Technology Manipur  
 Academic Year: 2022–2026
 
+## Project Documentation
+
+The complete project report includes:
+- System architecture
+- Hardware components
+- Circuit diagrams
+- Implementation methodology
+- Prototype photographs
+- Results and conclusion
+
+[View Complete Project Report](final%20doc.pdf)
+
